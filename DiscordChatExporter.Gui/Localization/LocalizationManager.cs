@@ -50,6 +50,7 @@ public partial class LocalizationManager : ObservableObject, IDisposable
             Language.German => GermanLocalization,
             Language.French => FrenchLocalization,
             Language.Spanish => SpanishLocalization,
+            Language.Chinese => ChineseLocalization,
             _ => EnglishLocalization,
         };
 
