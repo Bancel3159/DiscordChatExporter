@@ -1,0 +1,21 @@
+{
+  "IsUkraineSupportMessageEnabled": false,
+  "Theme": 0,
+  "Language": 6,
+  "IsAutoUpdateEnabled": true,
+  "IsTokenPersisted": true,
+  "RateLimitPreference": 3,
+  "ThreadInclusionMode": 0,
+  "Locale": null,
+  "IsUtcNormalizationEnabled": false,
+  "ParallelLimit": 1,
+  "LastToken": "enc:db1ab6442fd727811c4ce5e7b2b5337191a4beed038318f4eb2a16357670d1a16a231f822c96075dc751df575c29f40efad8550bfae4a2bd697f5e48c6b9fb44787142c080cb64c84c8d69e6caaa7e6a27d404f3ff06510e5142ad5179b862274df7",
+  "LastExportFormat": 1,
+  "LastPartitionLimitValue": null,
+  "LastMessageFilterValue": null,
+  "LastIsReverseMessageOrder": false,
+  "LastShouldFormatMarkdown": true,
+  "LastShouldDownloadAssets": false,
+  "LastShouldReuseAssets": false,
+  "LastAssetsDirPath": null
+}

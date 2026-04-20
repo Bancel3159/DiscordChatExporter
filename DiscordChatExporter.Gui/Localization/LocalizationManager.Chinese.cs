@@ -14,8 +14,7 @@ public partial class LocalizationManager
             [nameof(TokenWatermark)] = "Token",
             // Token instructions (personal account)
             [nameof(TokenPersonalHeader)] = "获取个人账户的 Token:",
-            [nameof(TokenPersonalTosWarning)] =
-                "*  自动操作用户账户技术上违反 TOS — **风险自负**!",
+            [nameof(TokenPersonalTosWarning)] = "*  自动操作用户账户技术上违反 TOS — **风险自负**!",
             [nameof(TokenPersonalInstructions)] = """
                 1. 在网页浏览器中打开 Discord 并登录
                 2. 打开任意服务器或私信频道
@@ -107,17 +106,14 @@ public partial class LocalizationManager
             [nameof(MessageFilterTooltip)] =
                 "仅包含满足此过滤器的消息（如 'from:foo#1234' 或 'has:image'）。参阅文档了解更多。",
             [nameof(ReverseMessageOrderLabel)] = "反转消息顺序",
-            [nameof(ReverseMessageOrderTooltip)] =
-                "以反向时间顺序导出消息（最新的在前）",
+            [nameof(ReverseMessageOrderTooltip)] = "以反向时间顺序导出消息（最新的在前）",
             [nameof(FormatMarkdownLabel)] = "格式化 Markdown",
-            [nameof(FormatMarkdownTooltip)] =
-                "处理 Markdown、提及和其他特殊标记",
+            [nameof(FormatMarkdownTooltip)] = "处理 Markdown、提及和其他特殊标记",
             [nameof(DownloadAssetsLabel)] = "下载资源",
             [nameof(DownloadAssetsTooltip)] =
                 "下载导出中引用的资源（用户头像、附件、嵌入式图片等）",
             [nameof(ReuseAssetsLabel)] = "复用资源",
-            [nameof(ReuseAssetsTooltip)] =
-                "复用之前下载的资源以避免冗余请求",
+            [nameof(ReuseAssetsTooltip)] = "复用之前下载的资源以避免冗余请求",
             [nameof(AssetsDirPathLabel)] = "资源目录路径",
             [nameof(AssetsDirPathTooltip)] =
                 "将资源下载到此目录。如果未指定，资源目录路径将从输出路径派生。",
@@ -127,11 +123,11 @@ public partial class LocalizationManager
             [nameof(CloseButton)] = "关闭",
             [nameof(CancelButton)] = "取消",
             // Dialog messages
-            [nameof(UkraineSupportTitle)] = "感谢你对乌克兰的支持!",
+            [nameof(UkraineSupportTitle)] = "一个乌克兰人做的软件",
             [nameof(UkraineSupportMessage)] = """
-                俄罗斯对我的国家发动种族灭绝战争，我感激每一个继续与乌克兰站在一起为我们争取自由的人。
+                我屏蔽了一些有立场的言论，让工具回归工具本身。
 
-                点击"了解更多"了解你可以如何提供帮助。
+                不要点击"了解更多"，那没什么用，给你要钱的。
                 """,
             [nameof(LearnMoreButton)] = "了解更多",
             [nameof(UnstableBuildTitle)] = "不稳定版本警告",
@@ -144,8 +140,7 @@ public partial class LocalizationManager
                 """,
             [nameof(SeeReleasesButton)] = "查看发布",
             [nameof(UpdateDownloadingMessage)] = "正在下载 {1} v{0} 的更新...",
-            [nameof(UpdateReadyMessage)] =
-                "更新已下载，将在退出时安装",
+            [nameof(UpdateReadyMessage)] = "更新已下载，将在退出时安装",
             [nameof(UpdateInstallNowButton)] = "立即安装",
             [nameof(UpdateFailedMessage)] = "执行应用程序更新失败",
             [nameof(ErrorPullingGuildsTitle)] = "获取服务器出错",
